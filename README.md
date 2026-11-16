@@ -1,6 +1,6 @@
 # xgfhh0x11
 
-[ORCID](https://orcid.org/my-orcid?orcid=0009-0007-3319-6301)
+Utku Erol 0009-0007-3319-6301 - [ORCID](https://orcid.org/my-orcid?orcid=0009-0007-3319-6301)
 
 Low-level security researcher focused on Windows kernel internals,
 hardware-assisted mitigations, and microarchitectural side channels.
