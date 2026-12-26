@@ -12,8 +12,7 @@ of formal and low-level systems.
 
 ## Portfolio
 
-Each project ships honest documentation: what actually runs, what is a
-stub or dead code, and what a result does and does not prove.
+Every project documents its architecture, current status, and the exact scope of its results.
 
 **Formal methods & verification**
 - [extp-paper](https://github.com/xgfhh0x11/extp-paper) — EXTp: a soundness theorem for counterfactual exploit replay on formally verified microkernels (seL4), with Isabelle/HOL mechanization
